@@ -20,41 +20,40 @@
 
 <!-- AUTO_KGMU_UPDATES_START -->
 # CURRENT KGMU UPDATES
-Updated: 2026-12-01 08:27 IST
+Updated: 2026-12-20 23:29 IST
 Use these categorized entries when answering questions about recent KGMU tenders, general notices, and examinations. Preserve official Hindi titles when the source is in Hindi.
 
 ## LATEST TENDERS
-1. 2026-11-28 — Ultrasound Machine (V2) (Q2)
-   Ref: GEM/2026/B/8327608
-   URL: https://www.kgmu.org/upload_file/user_download/1e8e4e1586131550f1edfac3c5f5a674.pdf
-2. 2026-11-28 — Quotation Notice — Ref. GEM/2026/B/8303601
-   Ref: GEM/2026/B/8303601
-   URL: https://www.kgmu.org/upload_file/user_download/f1b1361606f195bc114d4c3764071840.pdf
-3. 2026-11-28 — Super Micro Surgical Instruments
-   Ref: GEM/2026/B/8303662
-   URL: https://www.kgmu.org/upload_file/user_download/6f65861098920e972c6ad308fa78fcb6.pdf
+1. 2026-12-19 — Custom Bid Invitation on GeM Portal
+   Ref: 2532/P.C./26-27
+   URL: https://www.kgmu.org/upload_file/user_download/da3392ce0873d2f53c0617bd438974fe.pdf
+2. 2026-12-18 — Procurement of Items/Spares/Accessories on proprietary/single quotation basis for Department of Obs & Gynae. (M/S
+   Ref: Quotation Notice
+   URL: https://www.kgmu.org/upload_file/user_download/41858a4eb7f1cf50cfa018f0d6622c38.pdf
+3. 2026-12-18 — Providing Medical Gas pipe line System Drawing of Shatabdi Phase-2 Building at
+   Ref: 1433/Notice/EE/26
+   URL: https://www.kgmu.org/upload_file/user_download/583accaec3995c2a0af33cea1e590b68.pdf
 
 ## LATEST GENERAL NOTICES
 1. 2027-07-31 — Application are invited from eligible India citizens for the following position under the SIB SHInE
    Ref: Recruitment Notice
    URL: https://www.kgmu.org/upload_file/user_download/728ca20147d6892fefa5185cc64034cc.pdf
-2. 2026-11-21 — Advertisement Notice
-   Ref: vember 21
-   URL: https://www.kgmu.org/upload_file/user_download/bbd70cdb75a2d98a39f3badccb4d151b.pdf
-3. 2026-11-21 — Regarding UG Counseling 2026
-   Ref: 4224/2026
-   URL: https://www.kgmu.org/upload_file/user_download/fb053885ccf77d9fab2c317d92f2d279.pdf
+2. 2026-12-17 — Advertisement for the post of Junior Research Assistant under the CST -funded project, department of obstetrics and
+   Ref: OG/4659/26
+   URL: https://www.kgmu.org/upload_file/user_download/4bd3ba1a4e786a026231c6e9aca1fa24.pdf
+3. 2026-12-11 — Short Term Recruitment Senior Resident (Non-Medico) Through Walk-in-interview. Walk-in-interview on 21st December, 2026
+   Ref: 36425/JR/2026
+   URL: https://www.kgmu.org/upload_file/user_download/9f872b040b1deb1e73ba2ce702371de1.pdf
 
 ## LATEST EXAMINATION NOTICES
-1. 2026-11-27 — Regarding Final Examination Scheme-2027
+1. 2026-12-01 — Regarding Fee & Form Notice for M.Phil Clinical Psychology 2nd Year & Master in Health Profession Education (MHPE)
+   URL: https://www.kgmu.org/upload_file/user_download/bd336d658f5f0e17846966be115fa29c.pdf
+2. 2026-12-01 — Revised Scheme for MDS Final Year (Supple) Examination to be held in the Month of February 2027
+   Ref: 2060/Exam/General26
+   URL: https://www.kgmu.org/upload_file/user_download/8fda1df43921a02ef72d7e89ddee2647.pdf
+3. 2026-11-27 — Regarding Final Examination Scheme-2027
    Ref: 2037/Exam/General/2026
    URL: https://www.kgmu.org/upload_file/user_download/a7bbaca5a97dce9ec35f38cd980b78a3.pdf
-2. 2026-11-27 — Publication of Eligible and Ineligible Candidates' Lists for the Limited Departmental Competitive Examination (LDCE) and
-   Ref: Notice
-   URL: https://www.kgmu.org/upload_file/user_download/b5a53e83eb0e7c07b3508f82c70f8df2.pdf
-3. 2026-10-28 — Regarding examination form and fee notice of MBBS 1st and 2nd prof. supple exam
-   Ref: No../.066.../Exam/ General/2026
-   URL: https://www.kgmu.org/upload_file/user_download/c9117aef6ad6dd819414fbfc755005ee.pdf
 
 <!-- AUTO_KGMU_UPDATES_END -->
 
