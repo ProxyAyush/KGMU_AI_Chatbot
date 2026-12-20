@@ -6,7 +6,9 @@ from urllib.parse import urlparse
 p = Path(sys.argv[1] if len(sys.argv) > 1 else "latest_updates.json")
 d = json.loads(p.read_text(encoding="utf-8"))
 
-SECTIONS = {"tenders": True, "notices": False, "exam_notices": True}
+# Exam notices may be published without a notice number. item_payload
+# omits ref in that case. Only tenders require a reference.
+SECTIONS = {"tenders": True, "notices": False, "exam_notices": False}
 
 for section, require_ref in SECTIONS.items():
     assert section in d, f"Missing section: {section}"
