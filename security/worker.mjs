@@ -371,6 +371,7 @@ export default {
         if (deadline.aborted) break;
 
         const start = Date.now();
+        /** @type {number | string} */
         let status = 'network_error';
         const attempt = AbortSignal.any([deadline, AbortSignal.timeout(12000)]);
         let outcome = 'network_error';
@@ -397,8 +398,8 @@ export default {
             await upstream.body?.cancel();
 
             if (
-              [404, 408, 429].includes(status) ||
-              status >= 500
+              [404, 408, 429].includes(upstream.status) ||
+              upstream.status >= 500
             ) {
               continue;
             }
