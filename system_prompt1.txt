@@ -20,19 +20,19 @@
 
 <!-- AUTO_KGMU_UPDATES_START -->
 # CURRENT KGMU UPDATES
-Updated: 2026-12-21 11:31 IST
+Updated: 2026-12-22 02:44 IST
 Use these categorized entries when answering questions about recent KGMU tenders, general notices, and examinations. Preserve official Hindi titles when the source is in Hindi.
 
 ## LATEST TENDERS
-1. 2026-12-19 — Custom Bid Invitation on GeM Portal
+1. 2026-12-21 — Procurement of following item on proprietary/single quotation basis for different departments
+   Ref: 1932/26
+   URL: https://www.kgmu.org/upload_file/user_download/a0b6b160c099b0d32f24e98e42bf6582.pdf
+2. 2026-12-21 — Procurement of following item on a proprietary/single source basis
+   Ref: 1680/KGMU/P.C./2026
+   URL: https://www.kgmu.org/upload_file/user_download/8ceb0b7185769940c78dbfb367bc12a3.pdf
+3. 2026-12-19 — Custom Bid Invitation on GeM Portal
    Ref: 2532/P.C./26-27
    URL: https://www.kgmu.org/upload_file/user_download/da3392ce0873d2f53c0617bd438974fe.pdf
-2. 2026-12-18 — Procurement of Items/Spares/Accessories on proprietary/single quotation basis for Department of Obs & Gynae. (M/S
-   Ref: Quotation Notice
-   URL: https://www.kgmu.org/upload_file/user_download/41858a4eb7f1cf50cfa018f0d6622c38.pdf
-3. 2026-12-18 — Providing Medical Gas pipe line System Drawing of Shatabdi Phase-2 Building at
-   Ref: 1433/Notice/EE/26
-   URL: https://www.kgmu.org/upload_file/user_download/583accaec3995c2a0af33cea1e590b68.pdf
 
 ## LATEST GENERAL NOTICES
 1. 2027-07-31 — Application are invited from eligible India citizens for the following position under the SIB SHInE
