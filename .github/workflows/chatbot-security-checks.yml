@@ -1,7 +1,7 @@
 name: Chatbot security checks
 on:
   push:
-    branches: ['codex/kgmu-security-hardening']
+    branches: ['main', 'codex/kgmu-security-hardening', 'improve/kgmu-resilience-20261221']
     paths: ['script6.js', 'security/**', '.github/workflows/chatbot-security-checks.yml']
   pull_request:
     paths: ['script6.js', 'security/**', '.github/workflows/chatbot-security-checks.yml']
@@ -22,12 +22,13 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '21'
+          java-version: '25'
       - name: Syntax and Worker regression tests
         run: |
           node --check ../script6.js
           node --check worker.mjs
           node test-worker.mjs
+          node --test test-resilience.mjs test-worker-deadline.mjs
       - name: Install test dependencies
         run: npm install --no-save playwright@1.62.1 @firebase/rules-unit-testing firebase firebase-tools
       - name: Browser rendering and protected-source checks

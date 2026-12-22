@@ -619,7 +619,7 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
 
     // Retry & Resilience Configuration
     const API_TIMEOUT_MS = 32000;
-    const MAX_HISTORY_MESSAGES = 10;
+    const MAX_HISTORY_MESSAGES = 8;
 
     // Chat State
     let messages = [];
@@ -633,9 +633,18 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
     // Firebase config fetched from Cloudflare Worker
     let db, chatbotCollection;
     async function initFirebase() {
-        const res = await fetch(PROXY_URL + "/firebase-config");
-        if (!res.ok) throw new Error("Failed to fetch Firebase config");
-        const firebaseConfig = await res.json();
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 10000);
+        let firebaseConfig;
+        try {
+            const res = await fetch(PROXY_URL + "/firebase-config", {
+                signal: controller.signal, redirect: 'error'
+            });
+            if (!res.ok) throw new Error("Failed to fetch Firebase config");
+            firebaseConfig = await res.json();
+        } finally {
+            clearTimeout(timer);
+        }
         const { appCheckSiteKey, ...config } = firebaseConfig;
         if (!appCheckSiteKey || appCheckSiteKey.startsWith('REPLACE_')) throw new Error('App Check setup required');
         if (!firebase.apps.length) firebase.initializeApp(config);
@@ -658,6 +667,10 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
         try {
             firebaseReady ||= initFirebase().catch(error => { firebaseReady = null; throw error; });
             await firebaseReady;
+            // Consent can be withdrawn in another tab during setup.
+            if (!hasUserConsented()) return;
+            const consentTimestamp = localStorage.getItem('kgmuConsentTime');
+            if (!consentTimestamp || !Number.isFinite(Date.parse(consentTimestamp))) return;
             const today = new Date();
             const dateString = today.toISOString().split('T')[0];
             const randomField = generateRandomFieldName();
@@ -666,7 +679,7 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
                 answer: answer,
                 timestamp: firebase.firestore.FieldValue.serverTimestamp(),
                 consent: true,
-                consentTimestamp: localStorage.getItem('kgmuConsentTime') || new Date().toISOString()
+                consentTimestamp
             };
             const docRef = chatbotCollection.doc(dateString);
             const updateData = {};
@@ -826,7 +839,6 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
         if (message.length > 4000) { addBotMessage('Please limit your question to 4,000 characters.'); return; }
 
         addUserMessage(message);
-        messages.push({ role: "user", parts: [{ text: message }] });
         userInput.value = '';
         autosize.update(userInput);
 
@@ -844,7 +856,7 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
         if (premadeResponse) {
             setTimeout(() => {
                 addBotMessage(premadeResponse);
-                messages.push({ role: "model", parts: [{ text: premadeResponse }] });
+                rememberExchange(message, premadeResponse);
                 awaitingResponse = false;
                 saveToFirestore(message, premadeResponse);
                 if (!timerStarted) { startTimer(); timerStarted = true; } else { resetTimer(); }
@@ -855,49 +867,44 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
         }
 
         showTypingIndicator();
-        // Safety timeout: auto-remove typing indicator if everything else fails
-        const typingSafetyTimeout = setTimeout(() => {
-            removeTypingIndicator();
-            addBotMessage("Sorry, the request is taking too long. Please try again.");
-            awaitingResponse = false;
-            updateSendButtonState();
-            scrollToBottom();
-        }, 80000);
         try {
             const response = await callGeminiAPI(message);
-            clearTimeout(typingSafetyTimeout);
-            removeTypingIndicator();
-
-            // SANITIZE MODEL IDENTITY
-            const safeResponse = sanitizeResponse(response);
-
-            addBotMessage(safeResponse);
-            messages.push({ role: "model", parts: [{ text: safeResponse }] });
-            saveToFirestore(message, safeResponse);
-            awaitingResponse = false;
-
+            addBotMessage(response);
+            rememberExchange(message, response);
+            saveToFirestore(message, response);
             if (!timerStarted) { startTimer(); timerStarted = true; } else { resetTimer(); }
         } catch (error) {
-            clearTimeout(typingSafetyTimeout);
-            removeTypingIndicator();
             let errorMsg;
-            if (error.message && error.message.includes('429')) {
-                errorMsg = "The server is busy right now. Please wait a moment and try again.";
-            } else if (error.message && (error.message.includes('503') || error.message.includes('529'))) {
+            if (error.status === 429) {
+                errorMsg = "Too many requests. Please wait a minute and try again.";
+            } else if (error.status === 503 || error.status === 529) {
                 errorMsg = "The service is temporarily unavailable. Please try again in a minute.";
+            } else if (error.name === 'AbortError') {
+                errorMsg = "Your request timed out. Please try again.";
             } else {
                 errorMsg = "I'm sorry, I'm having trouble connecting right now. Please try again after 1-2 minutes.";
             }
+            // Preserve a new draft if the visitor typed during the request.
+            if (!userInput.value) {
+                userInput.value = message;
+                autosize.update(userInput);
+            }
             addBotMessage(errorMsg);
-            console.error('Error calling Gemini API:', error);
+            console.error('Chat request failed', error.status || error.name);
+        } finally {
+            removeTypingIndicator();
             awaitingResponse = false;
+            scrollToBottom();
+            updateSendButtonState();
         }
-        scrollToBottom();
-        updateSendButtonState();
     }
 
-    // Security helpers do not modify the existing site CSS.
-    function sanitizeResponse(text) { return String(text); }
+    // Keep complete, successful exchanges only. Never resend failed questions.
+    function rememberExchange(question, answer) {
+        messages.push({ role: 'user', text: question }, { role: 'model', text: answer });
+        if (messages.length > MAX_HISTORY_MESSAGES) messages.splice(0, 2);
+    }
+
     const securityScripts = new Map();
     function loadSecurityScript(src) {
         if (securityScripts.has(src)) return securityScripts.get(src);
@@ -914,18 +921,26 @@ const PROXY_URL = "https://kgmu-gemini-proxy.akaakayeye.workers.dev";
         return promise;
     }
     async function callGeminiAPI(userMessage) {
-        const history = messages.slice(0, -1).slice(-8).map(turn => ({role:turn.role,text:turn.parts.map(p=>p.text).join('\n').slice(0,8000)}));
-        while (history.length && (history[0].role !== 'user' || history.reduce((n,t)=>n+t.text.length, userMessage.length) > 20000)) history.shift();
+        const history = messages.slice();
+        let size = history.reduce((total, turn) => total + turn.text.length, userMessage.length);
+        while (history.length && size > 20000) {
+            size -= history[0].text.length + history[1].text.length;
+            history.splice(0, 2);
+        }
         const controller = new AbortController();
         const timeoutId = setTimeout(() => controller.abort(), API_TIMEOUT_MS);
         try {
             const response = await fetch(PROXY_URL, {
-                method:'POST', headers:{'Content-Type':'application/json'},
+                method:'POST', redirect:'error', headers:{'Content-Type':'application/json'},
                 body:JSON.stringify({message:userMessage,history}), signal:controller.signal
             });
-            if (!response.ok) throw new Error(`API request failed: ${response.status}`);
+            if (!response.ok) {
+                const error = new Error('Chat request failed');
+                error.status = response.status;
+                throw error;
+            }
             const data = await response.json();
-            if (typeof data.text !== 'string' || !data.text) throw new Error('Unexpected response');
+            if (typeof data?.text !== 'string' || !data.text.trim() || data.text.length > 8000) throw new Error('Unexpected response');
             return data.text;
         } finally { clearTimeout(timeoutId); }
     }
