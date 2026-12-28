@@ -20,40 +20,40 @@
 
 <!-- AUTO_KGMU_UPDATES_START -->
 # CURRENT KGMU UPDATES
-Updated: 2026-12-22 02:44 IST
+Updated: 2026-12-29 04:23 IST
 Use these categorized entries when answering questions about recent KGMU tenders, general notices, and examinations. Preserve official Hindi titles when the source is in Hindi.
 
 ## LATEST TENDERS
-1. 2026-12-21 — Procurement of following item on proprietary/single quotation basis for different departments
-   Ref: 1932/26
-   URL: https://www.kgmu.org/upload_file/user_download/a0b6b160c099b0d32f24e98e42bf6582.pdf
-2. 2026-12-21 — Procurement of following item on a proprietary/single source basis
-   Ref: 1680/KGMU/P.C./2026
-   URL: https://www.kgmu.org/upload_file/user_download/8ceb0b7185769940c78dbfb367bc12a3.pdf
-3. 2026-12-19 — Custom Bid Invitation on GeM Portal
-   Ref: 2532/P.C./26-27
-   URL: https://www.kgmu.org/upload_file/user_download/da3392ce0873d2f53c0617bd438974fe.pdf
+1. 2026-12-29 — Quotation Notice — Ref. GEM/2026/B/8342029
+   Ref: GEM/2026/B/8342029
+   URL: https://www.kgmu.org/upload_file/user_download/46908cc1e85b05fd84ebfd2215959adc.pdf
+2. 2026-12-28 — Supply and fixing of Sign sticker bearing the Name ŌĆ£Danger 440", earthing certificate etc in Electrical Panel room
+   Ref: 1475/EE/(E/M)
+   URL: https://www.kgmu.org/upload_file/user_download/88a4b7fa652f5341101b0f0afe500c11.pdf
+3. 2026-12-25 — Hiring of Professionals for Application Development and Maintenance - Digitisation of Survey Tools, Mobile Data
+   Ref: GEM/2026/B/8439129
+   URL: https://www.kgmu.org/upload_file/user_download/4bf4e975c85062b241c1448b78968b4d.pdf
 
 ## LATEST GENERAL NOTICES
 1. 2027-07-31 — Application are invited from eligible India citizens for the following position under the SIB SHInE
    Ref: Recruitment Notice
    URL: https://www.kgmu.org/upload_file/user_download/728ca20147d6892fefa5185cc64034cc.pdf
-2. 2026-12-17 — Advertisement for the post of Junior Research Assistant under the CST -funded project, department of obstetrics and
-   Ref: OG/4659/26
-   URL: https://www.kgmu.org/upload_file/user_download/4bd3ba1a4e786a026231c6e9aca1fa24.pdf
-3. 2026-12-11 — Short Term Recruitment Senior Resident (Non-Medico) Through Walk-in-interview. Walk-in-interview on 21st December, 2026
-   Ref: 36425/JR/2026
-   URL: https://www.kgmu.org/upload_file/user_download/9f872b040b1deb1e73ba2ce702371de1.pdf
+2. 2026-12-28 — Cochrane Systematic review/meta-analysis workshop" on April 8-10, 2027, by the Cochrane affiliate centre at
+   URL: https://www.kgmu.org/upload_file/user_download/aa93df64516e6715d868de624b9f0655.pdf
+3. 2026-12-26 — ÓżĖÓźĆÓż©Óż┐Óż»Óż░ Óż░ÓźćÓż£ÓźĆÓżĪÓźćÓżŻÓźŹÓż¤ (ÓżģÓż¬ÓżéÓż£ÓźĆÓżĢÓźāÓżż)/Óż©ÓżŠÓż© Óż¬ÓźĆ0Óż£ÓźĆ0 Óż£ÓźéÓż©Óż┐Óż»Óż░
+   Ref: 37665/S.R./J.R./2026
+   URL: https://www.kgmu.org/upload_file/user_download/3a9572342a99b742fb4d3552baa6bbe5.pdf
 
 ## LATEST EXAMINATION NOTICES
-1. 2026-12-01 — Regarding Fee & Form Notice for M.Phil Clinical Psychology 2nd Year & Master in Health Profession Education (MHPE)
-   URL: https://www.kgmu.org/upload_file/user_download/bd336d658f5f0e17846966be115fa29c.pdf
-2. 2026-12-01 — Revised Scheme for MDS Final Year (Supple) Examination to be held in the Month of February 2027
-   Ref: 2060/Exam/General26
-   URL: https://www.kgmu.org/upload_file/user_download/8fda1df43921a02ef72d7e89ddee2647.pdf
-3. 2026-11-27 — Regarding Final Examination Scheme-2027
-   Ref: 2037/Exam/General/2026
-   URL: https://www.kgmu.org/upload_file/user_download/a7bbaca5a97dce9ec35f38cd980b78a3.pdf
+1. 2026-12-28 — Regarding Fee & Form Online Date Notice for BDS 4th Professional (Supplementary) Examination-2027
+   Ref: 2181/Exam/General/2026
+   URL: https://www.kgmu.org/upload_file/user_download/5759bd68cb8cc58c4f140d6047ef4d84.pdf
+2. 2026-12-28 — Regarding Fee & Form Online Date Notice for BDS 1st Professional (Supplementary) Examination-2027
+   Ref: 2180/Exam/General/2026
+   URL: https://www.kgmu.org/upload_file/user_download/5eea369464fb1d8df31986a6d96125ff.pdf
+3. 2026-12-28 — Regarding Fee & Form Online Date Notice for MDS Final Year (Supplementary) Examination-2027
+   Ref: 2179/Exam/General/2026
+   URL: https://www.kgmu.org/upload_file/user_download/6f2049b5284e3428b236d82b11bf74d5.pdf
 
 <!-- AUTO_KGMU_UPDATES_END -->
 
