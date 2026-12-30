@@ -20,7 +20,7 @@
 
 <!-- AUTO_KGMU_UPDATES_START -->
 # CURRENT KGMU UPDATES
-Updated: 2026-12-30 12:29 IST
+Updated: 2026-12-31 01:20 IST
 Use these categorized entries when answering questions about recent KGMU tenders, general notices, and examinations. Preserve official Hindi titles when the source is in Hindi.
 
 ## LATEST TENDERS
@@ -38,11 +38,12 @@ Use these categorized entries when answering questions about recent KGMU tenders
 1. 2027-07-31 — Application are invited from eligible India citizens for the following position under the SIB SHInE
    Ref: Recruitment Notice
    URL: https://www.kgmu.org/upload_file/user_download/728ca20147d6892fefa5185cc64034cc.pdf
-2. 2026-12-28 — Joining of MD/MS students
+2. 2026-12-30 — Notice
+   Ref: tice No
+   URL: https://www.kgmu.org/upload_file/user_download/f337515d0d69f267c45842ec69e8a816.pdf
+3. 2026-12-28 — Joining of MD/MS students
    Ref: 561/Dean-Academics/2026
    URL: https://www.kgmu.org/upload_file/user_download/f870184cb35c0aad9a14a3d24d9b6dba.pdf
-3. 2026-12-28 — Cochrane Systematic review/meta-analysis workshop" on April 8-10, 2027, by the Cochrane affiliate centre at
-   URL: https://www.kgmu.org/upload_file/user_download/aa93df64516e6715d868de624b9f0655.pdf
 
 ## LATEST EXAMINATION NOTICES
 1. 2026-12-28 — Regarding Fee & Form Online Date Notice for BDS 4th Professional (Supplementary) Examination-2027
